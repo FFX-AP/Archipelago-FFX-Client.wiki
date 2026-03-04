@@ -12,14 +12,13 @@ LAST UPDATED: `March 3, 2026`
 ***
 ### Credits
 
-`Peppy`, for creating the framework that makes this possible; Fahrenheit
-<br>`Evelyn`, for helping create Fahrenheit, and helping this project additionally.
-<br>`Rurusachi`, for spearheading and being the backbone of this project; creating the apworld, a majority of features, while using a very early Fahrenheit.
-<br>`Andrewki`, for creating this organization, creating the Poptracker, and contributing features.
-<br>`Relvanth`, for learning many things from scratch to shape and maintain the Poptracker.
-<br>`Omnises`, for further documentation, and helping out
-<br>`Pepen`, for creating initial documentation, and organizing our early efforts.
-<br>`Aqua`, for starting the initial thread, and being passionate about this game.
+`Peppy` and `Evelyn` - Developers of Fahrenheit (modding framework for FFX). They've also provided a lot of support.\
+<br>`Rurusachi` - Spearheading and being the backbone of this project; creating the apworld, a majority of features, while using a very early Fahrenheit.
+<br>`Andrewki` - Created the Poptracker pack and contributed to the client, APWorld, and the modified CSR.
+<br>`Relvanth` - Assisted in extracting
+<br>`Omnises` - Modified CSR for use with AP, provided some help with the APWorld and assets for the Poptracker pack.
+<br>`Pepen` - Creating initial documentation, and organizing all the early testing.
+<br>`Aqua` - Created the initial FFX thread in the AP Discord, and being passionate about this amazing game.
 
 
 (PLEASE edit if you are unhappy with my poor descriptions :)
