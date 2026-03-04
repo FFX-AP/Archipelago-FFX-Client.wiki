@@ -11,9 +11,15 @@ LAST UPDATED: `March 3, 2026`
 
 ***
 ### Credits
-APWorld: Rurusachi, Andrewki
-<br>Fahreinheit: Peppy, Evelyn, Rurusachi
-<br>Poptracker: Andrewki, Relvanth, Omnises
-<br>Documentation: Pepen, Omnises
 
-(tag urself for right now)
+Peppy, for creating the framework that makes this possible; Fahrenheit
+Evelyn, for helping create Fahrenheit, and helping this project additionally.
+Rurusachi, for spearheading and being the backbone of this project; creating the apworld, using a very early Fahrenheit
+Andrewki, for creating this organization, creating the Poptracker, and contributing entire features.
+Relvanth, for learning many things from scratch to shape and maintain the Poptracker.
+Omnises, for further documentation, and helping out
+Pepen, for creating initial documentation, and organizing our early efforts.
+Aqua, for starting the initial thread, and being passionate about this game.
+
+
+(PLEASE edit if you are unhappy with my poor descriptions :)
