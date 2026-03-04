@@ -22,4 +22,4 @@ LAST UPDATED: `March 3, 2026`
 <br>`Aqua` - Created the initial FFX thread in the AP Discord, and being passionate about this amazing game.
 
 
-(PLEASE edit if you are unhappy with my poor descriptions :)
+(PLEASE edit if you are unhappy with your description :)
