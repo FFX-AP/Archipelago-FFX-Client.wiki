@@ -11,7 +11,7 @@ LAST UPDATED: `March 3, 2026`
 
 ***
 ### Credits
-APWorld: Rurusachi, Andrewski
+APWorld: Rurusachi, Andrewki
 <br>Fahreinheit: Peppy, Evelyn, Rurusachi
-<br>Poptracker: Andrewski, Relvanth, Omnises
+<br>Poptracker: Andrewki, Relvanth, Omnises
 <br>Documentation: Pepen, Omnises
