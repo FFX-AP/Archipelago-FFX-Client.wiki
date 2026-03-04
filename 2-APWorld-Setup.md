@@ -7,7 +7,7 @@ _If you don’t know how to set Archipelago up, check out the [setup guide from 
 ***
 
 1. Ensure your version of Archipelago is version **0.6.5** or higher. The latest release is version **0.6.6**.
-2. Download the _ffx.apworld_ from the #releases forum, and then Double Click on the _ffx.apworld_ file.
+2. Download the `ffx.apworld` from the #releases forum, and then Double Click on the `ffx.apworld` file.
    - Alternatively, you can drag the file to `C:\ProgramData\Archipelago\custom_worlds`
 .<br> Either will install the custom world on Archipelago.
    - Download the one in the FFX Major Releases thread for the most stable experience.
