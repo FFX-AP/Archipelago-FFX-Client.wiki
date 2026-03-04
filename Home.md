@@ -5,9 +5,9 @@
 ***
 
 LAST UPDATED: `March 3, 2026`
-<br>FOR ADDITIONAL COMMENTS, QUESTIONS, CONCERNS; PLEASE REACH OUT:
+<br><br>FOR ADDITIONAL COMMENTS, QUESTIONS, CONCERNS; PLEASE REACH OUT:
 <br>Final Fantasy X Archipelago World Testing > #setup-help
-<br>_or_ Archipelago > future-game-design > Final Fantasy X HD Remaster
+<br>_OR_ [Archipelago](https://discord.gg/W2SFm6ETfH) > #future-game-design > [Final Fantasy X HD Remaster](https://discord.com/channels/731205301247803413/1304953414148554824)
 
 ***
 ### Credits
