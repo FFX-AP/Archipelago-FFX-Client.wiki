@@ -2,7 +2,7 @@ _Note: This has a standard custom APWorld setup. If you’re already experienced
 
 _If you don’t know how to set Archipelago up, check out the [setup guide from the official site](https://archipelago.gg/tutorial/Archipelago/setup_en), and particularly the [hosting section](https://archipelago.gg/tutorial/Archipelago/setup_en#hosting-an-archipelago-server) to learn how to host an Archipelago server._
 
-**Please have installed all required items listed in the Required Software section**
+**Please have installed all required items listed in the [Required Software](https://github.com/FFX-AP/Archipelago-FFX-Client/wiki/1.-Required-Software) section**
 
 ***
 
