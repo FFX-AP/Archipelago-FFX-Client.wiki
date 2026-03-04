@@ -12,7 +12,8 @@ LAST UPDATED: `March 3, 2026`
 ***
 ### Credits
 
-`Peppy` and `Evelyn` - Developers of Fahrenheit (modding framework for FFX). They've also provided a lot of support.
+`Peppy` - Developer of Fahrenheit (modding framework for FFX). Has provided a _lot_ of support.
+<br>`Evelyn` - Developer of Fahrenheit (modding framework for FFX). Has additionally contributed to this project.
 <br>`Rurusachi` - Spearheading and being the backbone of this project; creating the apworld, a majority of features, while using a very early Fahrenheit.
 <br>`Andrewki` - Created the Poptracker pack and contributed to the client, APWorld, and the modified CSR.
 <br>`Relvanth` - Assisted in extracting
