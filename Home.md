@@ -24,4 +24,4 @@ LAST UPDATED: `March 3, 2026`
 [**Peppy**](https://github.com/fkelava) - Developer of Fahrenheit (modding framework for FFX). Has provided a _lot_ of support.
 <br>[**EvelynTSMG**](https://github.com/EvelynTSMG) 🌸 - Developer of Fahrenheit, contributor to the FFX Archipelago.
 
-(PLEASE edit if you are unhappy with your description :)
+(PLEASE edit if you are unhappy with your description 🙂)
