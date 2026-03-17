@@ -12,14 +12,16 @@ LAST UPDATED: `March 3, 2026`
 ***
 ### Credits
 
-`Peppy` - Developer of Fahrenheit (modding framework for FFX). Has provided a _lot_ of support.
-<br>`Evelyn` - Developer of Fahrenheit (modding framework for FFX). Has additionally contributed to this project.
-<br>`Rurusachi` - Spearheading and being the backbone of this project; creating the APWorld, fixing up an early Fahrenheit, creating the client, and made the majority of features.
-<br>`Andrewki` - Created this organization to help developer cooperation, created the Poptracker pack, and contributed to the client, APWorld, and the modified CSR.
-<br>`Relvanth` - Assisted in creating assets for the Poptracker pack, and maintaining the Poptracker pack.
-<br>`Omnises` - Modified CSR for use with AP, extracted and created assets for the Poptracker pack, and maintaining documentation.
-<br>`Pepen` - Creating initial documentation, and organizing all the early testing.
-<br>`Aqua` - Created the initial FFX thread in the AP Discord, and being passionate about this amazing game.
+#### Archipelago
+[**Rurusachi**](https://github.com/Rurusachi) - Spearheading and being the backbone of this project; creating the APWorld, fixing up an early Fahrenheit, creating the client, and made the majority of features.
+<br>[**Andrewki**](https://github.com/Andrewki44) - Created this organization to help developer cooperation, created the Poptracker pack, and contributed to the client, APWorld, and the modified CSR.
+<br>[**Relvanth**](https://github.com/Relvanth) - Assisted in creating assets for the Poptracker pack, and maintaining the Poptracker pack.
+<br>[**Omnises**](https://github.com/Omnises) - Modified CSR for use with AP, extracted and created assets for the Poptracker pack, and maintaining documentation.
+<br>**Pepen** - Creating initial documentation, and organizing all the early testing.
+<br>[**Aqua**](https://github.com/Ryujin032) - Created the initial FFX thread in the AP Discord, and being passionate about this amazing game.
 
+#### Fahrenheit
+[**Peppy**](https://github.com/fkelava) - Developer of Fahrenheit (modding framework for FFX). Has provided a _lot_ of support.
+<br>[**EvelynTSMG**](https://github.com/EvelynTSMG) 🌸 - Developer of Fahrenheit, contributor to the FFX Archipelago.
 
 (PLEASE edit if you are unhappy with your description :)
