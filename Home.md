@@ -1,6 +1,6 @@
 # Final Fantasy X Archipelago
 
-**Click [here](https://github.com/FFX-AP/Archipelago-FFX-Client/wiki/2-APWorld-Setup) to get started**
+**Click [here](https://github.com/FFX-AP/Archipelago-FFX-Client/wiki/2.-APWorld-Setup) to get started**
 
 ***
 
