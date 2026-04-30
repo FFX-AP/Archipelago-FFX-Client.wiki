@@ -20,6 +20,7 @@ LAST UPDATED: `March 30, 2026`
 [**Omnises**](https://github.com/Omnises) - Modified CSR for use with AP, extracted and created assets for the Poptracker pack, and maintaining documentation.<br>
 
 **Pepen** - Creating initial documentation, and organizing all the early testing.<br>
+**Dr. Hfuhruhurr** - Creating a locations guide, and the more descriptive location names we now use.
 [**Aqua**](https://github.com/Ryujin032) - Created the initial FFX thread in the AP Discord, and being passionate about this amazing game.<br>
 
 #### Fahrenheit
